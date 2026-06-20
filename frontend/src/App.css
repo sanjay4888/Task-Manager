@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app { min-height: 100vh; padding: 40px 20px; }
+.container { max-width: 700px; margin: 0 auto; }
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.add-btn {
+  width: 100%;
+  height: 52px;
+  margin-bottom: 24px;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.task-form {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  border: 1px solid #334155;
+}
+
+.task-form input, .task-form textarea, .task-form select {
+  width: 100%;
+  padding: 12px;
+  background: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.task-form input:focus, .task-form textarea:focus, .task-form select:focus {
+  outline: none;
+  border-color: #22d3ee;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.form-actions button {
+  flex: 1;
+  height: 44px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-actions button[type="button"] {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+.form-actions button[type="submit"] {
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  color: white;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 10px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #94a3b8;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filters button.active {
+  background: #334155;
+  color: #22d3ee;
+  border-color: #22d3ee;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  border-left: 4px solid #334155;
+  gap: 16px; /* Adds space between left and right */
+}
+
+.task.priority-high { border-left-color: #ef4444; }
+.task.priority-medium { border-left-color: #f59e0b; }
+.task.priority-low { border-left-color: #22c55e; }
+
+.task-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+}
+
+.checkbox {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #22d3ee;
+  line-height: 1;
+  user-select: none;
+  margin-top: 2px;
+}
+
+.checkbox:hover {
+  color: #06b6d4;
+}
+
+.task-content { 
+  flex: 1; 
+}
+
+.task-title {
+  font-weight: 600;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.task.done .task-title {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.task-notes {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin: 8px 0 4px 0;
+}
+
+.task-date {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* This adds space between MEDIUM and Delete */
+}
+
+.priority-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.priority-badge.high { background: #7f1d1d; color: #fca5a5; }
+.priority-badge.medium { background: #78350f; color: #fcd34d; }
+.priority-badge.low { background: #14532d; color: #86efac; }
+
+.task button {
+  padding: 8px 16px;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.task button:hover {
+  background: #dc2626;
+}
